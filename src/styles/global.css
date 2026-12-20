@@ -784,6 +784,26 @@ button {
   transform: rotate(-8deg);
 }
 
+.project-visual--sea .project-visual-photo,
+.project-card:hover .project-visual--sea .project-visual-photo {
+  opacity: 1;
+  object-position: 65% center;
+  filter: none;
+}
+
+.project-visual--sea::before {
+  display: none;
+}
+
+.project-visual--sea::after {
+  background: linear-gradient(0deg, #10293f9e, transparent 50%);
+}
+
+.project-visual--sea p {
+  color: #fff;
+  text-transform: uppercase;
+}
+
 .project-visual--detailing {
   background: var(--olive);
 }
@@ -2946,6 +2966,10 @@ button {
   .project-copy {
     grid-template-columns: 1fr 32px;
     padding: 26px;
+  }
+
+  .sea-mark {
+    display: none;
   }
 
   .project-number {
